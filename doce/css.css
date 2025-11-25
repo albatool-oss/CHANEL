@@ -1,0 +1,236 @@
+.contact{
+    position: relative;
+    min-height: 100vh;
+    padding: 50px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: #84bef8;
+}
+.contact .content{
+max-width: 800px;
+text-align: center;
+
+} 
+.contact .content h2{
+    font-size: 3em;
+    color: #000000;
+    font-weight: 500;
+}
+.contact .content p{
+    color: #ffffff;
+    font-size: 1.1em;
+    font-weight: 300;
+}
+.con-r{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:50px;
+    background: #c8c8f1;
+    margin-top: 30px;
+}
+.info{
+    width: 70%;
+    display: flex;
+    flex-direction:column ;
+
+}
+ .box{
+
+    position: relative;
+    padding: 20px;
+    display: flex;
+    cursor: pointer;
+}
+ .icon{
+    position: relative;
+    min-width: 60px;
+    height: 60px;
+background: repeating-conic-gradient(from 27.5deg,#01dbc2 0%,#01dbc2 10%, transparent 50%);
+display: flex;
+justify-content: center;
+align-items: center;
+
+ }
+ .icon::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+   
+background: repeating-conic-gradient(from 117deg,#01dbc2 0%,#01dbc2 10%, transparent 50%);
+ }
+ .icon::after{
+    content: '';
+    position: absolute;
+    inset: 2px;
+background:#222;
+ }
+.icon b{
+    position: absolute;
+    inset: 8px;
+    background: #01dbc2;
+    z-index: 2;
+}
+.icon i{
+    position: relative;
+    z-index: 1000;
+    color: #333;
+    font-size: 1.25em;
+}
+.text{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    font-size: 1.1em;
+    color: #fff;
+    font-family: 300;
+}
+.text h3{
+
+    font-weight: 500;
+    color: #01dbc2;
+
+}
+.txt{
+    color: #181515;
+    margin-top: 50px;
+    font-weight: 500;
+border-left: 50px solid #01dbc2;
+padding-left: 10px;
+line-height: 1em;
+
+}
+ .sci{
+
+    position: relative;
+    display: flex;
+    gap: 30px;
+    margin: 20px 0;
+
+ }  
+ .sci li{
+    list-style: none;
+
+ } 
+ .sci li a{
+    color: #fff;
+    font-size: 1.5em;
+    transition: 0.25s;
+
+ }
+ .sci li a:hover{
+    color: #01dbc2;
+    filter: drop-shadow(0 0 5px #010101);
+
+
+ }
+ .form{
+
+    position: relative;
+    width: 40%;
+    background: repeating-conic-gradient(from var(--a),#01dbc2 0%,#01dbc2 10%, transparent 50%);
+    animation:animate 6s linear infinite;
+    padding: 60px;
+
+ }
+ @property --a
+ {
+    syntax: '<angle>';
+    inherits: false;
+    initial-value: 0deg;
+
+ }
+ @keyframes animate
+ {
+    0%{
+        --a: 0deg
+    }
+
+    100%{
+        --a: 360deg
+    }
+ }
+ .form{
+position: relative;
+z-index: 10;
+ }
+ .form h2{
+    font-size: 2em;
+    color: #000;
+    font-weight: 500;
+
+ }
+ .inputbox{
+    position: relative;
+    width: 100%;
+    margin-top: 20px;
+
+ }
+ .inputbox input{
+    width: 100%;
+    padding: 5px 0;
+    font-size: 1.1em;
+    border: none;
+    background: transparent;
+    border-bottom: 2px solid white;
+    color: #000;
+    outline: none;
+
+ }
+ textarea {
+    width: 100%;
+    padding: 5px 0;
+    font-size: 1.1em;
+    border: none;
+    background: transparent;
+    border-bottom: 2px solid white;
+    color: #000;
+    outline: none;
+    resize: none;
+ }
+ span{
+    position: absolute;
+    left: 0;
+    padding: 5xp 0;
+    pointer-events: none;
+    margin:10px 0 ;
+    font-size: 1.1em;
+    transition: 0.5s;
+ }
+ input:focus~span,textarea:focus~span,
+ input:valid~span,textarea:valid~span{
+    color: #ffffff;
+    transform: translateY(-24px);
+    font-size: 0.9em;
+ }
+.inputbox input[type="submit"]{
+    width: 100;
+    background-color: #ffffff;
+    color: #01dbc2;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 1.1em;
+    font-weight: 500;
+
+}
+@media(max-width:991px)
+{
+    .contact{
+        padding: 50px;
+    }
+    .con-r{
+        flex-direction: column;
+    }
+    .info,
+    .form{
+        width: 100%;
+    }
+    .form{
+        padding: 10px;
+    }
+}
